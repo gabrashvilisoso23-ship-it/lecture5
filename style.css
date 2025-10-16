@@ -1,0 +1,34 @@
+*{margin: 0;
+box-sizing: border-box;}
+
+.box{
+width: 316px;
+height: 497px;
+border-radius: 20px;
+background-color: #FFFFFF;
+margin-left: 500px;
+margin-top: 150px;
+padding-top: 20px;
+padding-left: 15px;
+
+}
+
+.content{background-color: antiquewhite;}
+
+.qr_box{
+
+    width:288px;
+    height:286px;
+   background-color:  #3685FF;
+    border-radius: 20px;
+    padding-left: 65px;
+    padding-top:65px;
+}
+
+
+.test{
+display: flex;
+flex-direction: column-reverse;
+
+}
+
